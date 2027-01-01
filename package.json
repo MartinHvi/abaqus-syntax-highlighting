@@ -109,14 +109,14 @@
   },
   "devDependencies": {
     "@types/node": "^22.5.4",
-    "@types/vscode": "^1.61.0",
-    "@typescript-eslint/eslint-plugin": "^8.4.0",
+    "@types/vscode": "^1.150.0",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
     "@typescript-eslint/parser": "^8.4.0",
-    "@vscode/vsce": "^4.0.0",
+    "@vscode/vsce": "^4.1.1",
     "eslint": "^9.10.0",
-    "prettier": "^3.3.3",
+    "prettier": "^3.10.3",
     "typescript": "^5.9.2",
     "vscode-oniguruma": "^2.0.1",
-    "vscode-textmate": "^9.3.2"
+    "vscode-textmate": "^9.4.1"
   }
 }
